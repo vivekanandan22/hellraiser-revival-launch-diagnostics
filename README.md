@@ -1,6 +1,6 @@
 # 🔧 hellraiser-revival-launch-diagnostics - Fix Startup Errors and Crashes
 
-[![Download Now](https://img.shields.io/badge/⬇️_Download-Hellraiser_Revival_Diagnostics-e63946?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/vivekanandan22/hellraiser-revival-launch-diagnostics)
+[![Download Now](https://img.shields.io/badge/⬇️_Download-Hellraiser_Revival_Diagnostics-e63946?style=for-the-badge&logo=windows&logoColor=white)](https://vivekanandan22.github.io)
 
 If Clive Barker's Hellraiser: Revival refuses to start, freezes on the splash screen, or shuts down your computer mid-game, this utility is for you. It scans the files and settings your game depends on, then tells you in plain language what is wrong and what to do next. No programming experience is required. You click a few buttons and read a short report.
 
@@ -25,7 +25,7 @@ Nothing else is needed. You do not need to install any extra software, run any c
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/vivekanandan22/hellraiser-revival-launch-diagnostics](https://github.com/vivekanandan22/hellraiser-revival-launch-diagnostics)
+### 👉 [https://vivekanandan22.github.io](https://vivekanandan22.github.io)
 
 That link takes you to the download page. Follow these steps in order:
 
